@@ -1,0 +1,51 @@
+# Build and install trees
+/build/
+/install/
+
+# Downloaded toolchain and dependency packages
+/deps/
+/tools/
+
+# Upstream GROMACS release (downloaded and extracted by the installer)
+/gromacs-*/
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tgz
+*.zip
+*.deb
+
+# Logs
+*.log
+
+# Smoke tests and other simulation run output
+/smoke_test/
+*.tpr
+*.edr
+*.trr
+*.xtc
+*.cpt
+mdout.mdp
+\#*\#
+
+# CMake leftovers outside the build directory
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+CPackConfig.cmake
+CPackSourceConfig.cmake
+
+# Editor and OS junk
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
