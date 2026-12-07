@@ -1,0 +1,36 @@
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/rajeev/HIMA/install/bin/gmx
+Data prefix:  /home/rajeev/HIMA/install
+Working dir:  /home/rajeev/HIMA/replica_pep_350ns/pep22_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -update gpu -nb gpu -pme gpu -bonded gpu -ntmpi 1 -ntomp 7 -pin off -cpt 5 -maxh 23.5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 7 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 100000000, 200000.0 ps).
+
+
+Received the TERM signal, stopping within 200 steps
+
+
+               Core t (s)   Wall t (s)        (%)
+       Time:   494872.609    70696.143      700.0
+                         19h38:16
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       20.420        1.175        8.462           37.439 
+
+GROMACS reminds you: "It may be worthwhile to reflect on whether the predictive power of the force fields used is sufficient to justify the enormous usage of computer power and energy." (Anonymous reviewer, upon reading a draft of 10.1002/jcc.70059)
+

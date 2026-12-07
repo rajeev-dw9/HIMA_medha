@@ -1,0 +1,107 @@
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/rajeev/HIMA/install/bin/gmx
+Data prefix:  /home/rajeev/HIMA/install
+Working dir:  /home/rajeev/HIMA/replica_pep_350ns/pep4_r2
+Command line:
+  gmx mdrun -s md350.tpr -deffnm md -nb gpu -pme gpu -bonded gpu -update cpu -ntmpi 1 -ntomp 14 -pin off -cpt 5 -maxh 23.5 -noappend
+
+
+Back Off! I just backed up md.part0001.log to ./#md.part0001.log.1#
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 14 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps.
+
+Step 14699600: Run time exceeded 23.265 hours, will terminate the run within 200 steps
+
+               Core t (s)   Wall t (s)        (%)
+       Time:  1172565.591    83754.692     1400.0
+                         23h15:54
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       30.328        0.791        5.698           55.609 
+
+GROMACS reminds you: "Requiem, bring the dissident from slumber" (Bad Religion)
+
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/rajeev/HIMA/install/bin/gmx
+Data prefix:  /home/rajeev/HIMA/install
+Working dir:  /home/rajeev/HIMA/replica_pep_350ns/pep4_r2
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update cpu -ntmpi 1 -ntomp 14 -pin off -cpt 5 -maxh 23.5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 14 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 14699700,  29399.4 ps).
+
+
+Received the TERM signal, stopping within 200 steps
+
+
+               Core t (s)   Wall t (s)        (%)
+       Time:   321276.104    22948.321     1400.0
+                         6h22:28
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       32.356        0.742        5.341           59.327 
+
+GROMACS reminds you: "Is it the invisible chemistry stuff?" (Frida Hyvonen)
+
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/rajeev/HIMA/install/bin/gmx
+Data prefix:  /home/rajeev/HIMA/install
+Working dir:  /home/rajeev/HIMA/replica_pep_350ns/pep4_r2
+Command line:
+  gmx mdrun -s md200.tpr -cpi md.cpt -deffnm md -update gpu -nb gpu -pme gpu -bonded gpu -ntmpi 1 -ntomp 7 -pin off -cpt 5 -maxh 23.5 -noappend
+
+Reading file md200.tpr, VERSION 2026.4 (single precision)
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 7 OpenMP threads 
+
+starting mdrun 'Title'
+100000000 steps, 200000.0 ps (continuing from step 18996600,  37993.2 ps).
+
+
+Received the TERM signal, stopping within 200 steps
+
+
+               Core t (s)   Wall t (s)        (%)
+       Time:   494880.005    70697.169      700.0
+                         19h38:17
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       20.773        1.155        8.318           38.090 
+
+GROMACS reminds you: "It may be worthwhile to reflect on whether the predictive power of the force fields used is sufficient to justify the enormous usage of computer power and energy." (Anonymous reviewer, upon reading a draft of 10.1002/jcc.70059)
+

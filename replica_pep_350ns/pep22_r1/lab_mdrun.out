@@ -1,0 +1,34 @@
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep22_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 108354300, 216708.6 ps).
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:  1084523.369   135565.423      800.0
+                         1d13h39:25
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       84.951        0.283        2.034          155.750 
+
+GROMACS reminds you: "I try to identify myself with the atoms... I ask what I would do If I were a carbon atom or a sodium atom." (Linus Pauling)
+

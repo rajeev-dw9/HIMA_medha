@@ -1,0 +1,296 @@
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep7_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 108429900, 216859.8 ps).
+Internal error in destructor of UpdateConstrainGpu: Freeing of the device buffer failed. CUDA error #700 (cudaErrorIllegalAddress): an illegal memory access was encountered.
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4
+Source file: src/gromacs/gpu_utils/device_stream.cu (line 113)
+Function:    DeviceStream::synchronize() const::<lambda()>
+
+Assertion failed:
+Condition: stat == cudaSuccess
+cudaStreamSynchronize failed. CUDA error #700 (cudaErrorIllegalAddress): an
+illegal memory access was encountered.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep7_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 155979300, 311958.6 ps).
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep7_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update cpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 162161600, 324323.2 ps).
+
+Step 164873274, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000808 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   55.5    0.1111   0.1110      0.1111
+
+Step 164873275, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000812 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   36.7    0.1110   0.1111      0.1111
+
+Step 164873276, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000011, max 0.002214 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   34.8    0.1111   0.1111      0.1111
+
+Step 164873277, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000012, max 0.002463 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   36.9    0.1111   0.1110      0.1111
+
+Step 164873278, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000612 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   31.0    0.1114   0.1111      0.1111
+
+Step 164873279, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000038, max 0.007029 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   36.3    0.1110   0.1105      0.1111
+  77288  77290   35.6    0.1111   0.1119      0.1111
+
+Step 164873280, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000036, max 0.006938 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   41.3    0.1119   0.1116      0.1111
+
+Step 164873281, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000036, max 0.008059 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   49.5    0.1116   0.1114      0.1111
+
+Step 164873283, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000016, max 0.003116 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   34.3    0.1111   0.1108      0.1111
+
+Step 164873286, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000009, max 0.001847 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   30.5    0.1110   0.1111      0.1111
+
+Step 164873287, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000009, max 0.001759 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77290   42.8    0.1111   0.1112      0.1111
+
+Step 164873314, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000012, max 0.002448 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   32.1    0.1111   0.1110      0.1111
+
+Step 164873318, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000005, max 0.000202 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   34.1    0.1111   0.1111      0.1111
+
+Step 164873320, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000005, max 0.000565 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   32.2    0.1111   0.1111      0.1111
+
+Step 164873321, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000635 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   32.5    0.1111   0.1111      0.1111
+
+Step 164873327, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000037, max 0.007417 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  58600  58601   38.6    0.1111   0.1111      0.1111
+  77288  77289   49.4    0.1111   0.1103      0.1111
+  77288  77290   41.9    0.1111   0.1106      0.1111
+
+Step 164873328, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000705 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  58600  58601   30.0    0.1111   0.1111      0.1111
+
+Step 164873329, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000006, max 0.000537 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   48.7    0.1110   0.1111      0.1111
+
+Step 164873330, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000044, max 0.009955 (between atoms 77288 and 77290)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   59.4    0.1111   0.1114      0.1111
+
+Step 164873331, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.011698, max 2.760765 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   90.0    0.1114   0.4178      0.1111
+  77288  77290   90.0    0.1100   0.1285      0.1111
+Wrote pdb files with previous and current coordinates
+
+Step 164873332, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.001803, max 0.425132 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77288  77289   90.0    0.4178   0.1583      0.1111
+  77288  77290   72.1    0.1285   0.1144      0.1111
+
+Step 164873333, time 329747 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 7.651080, max 1279.153198 (between atoms 77288 and 77289)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  77282  77283  131.3    0.1111 142.1552      0.1111
+  77288  77289   91.2    0.1583 142.2250      0.1111
+  77288  77290   90.0    0.1144   0.4555      0.1111
+Wrote pdb files with previous and current coordinates
+
+WARNING: Could not free page-locked memory. An unhandled error from a previous CUDA operation was detected. CUDA error #700 (cudaErrorIllegalAddress): an illegal memory access was encountered.
+
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4
+Source file: src/gromacs/gpu_utils/pmalloc.cu (line 88)
+
+Fatal error:
+cudaFreeHost failedCUDA error #700 (cudaErrorIllegalAddress): an illegal
+memory access was encountered.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep7_r1
+Command line:
+  gmx mdrun -s md350.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update cpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md350.tpr, VERSION 2025.3 (single precision)
+Note: file tpx version 137, software tpx version 138
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+175000000 steps, 350000.0 ps (continuing from step 164801200, 329602.4 ps).
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:   221863.589    27732.951      800.0
+                         7h42:12
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       63.547        0.378        2.719          116.501 
+
+GROMACS reminds you: "I'm a strong believer that ignorance is important in science. If you know too much, you start seeing reasons why things won't work. That's why its important to change your field to collect more ignorance." (Sydney Brenner)
+

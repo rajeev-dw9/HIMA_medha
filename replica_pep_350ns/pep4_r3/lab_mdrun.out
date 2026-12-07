@@ -1,0 +1,107 @@
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep4_r3
+Command line:
+  gmx mdrun -s md200.tpr -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md200.tpr, VERSION 2026.4 (single precision)
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+100000000 steps, 200000.0 ps.
+Internal error in destructor of UpdateConstrainGpu: Freeing of the device buffer failed. CUDA error #700 (cudaErrorIllegalAddress): an illegal memory access was encountered.
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4
+Source file: src/gromacs/gpu_utils/device_stream.cu (line 113)
+Function:    DeviceStream::synchronize() const::<lambda()>
+
+Assertion failed:
+Condition: stat == cudaSuccess
+cudaStreamSynchronize failed. CUDA error #700 (cudaErrorIllegalAddress): an
+illegal memory access was encountered.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep4_r3
+Command line:
+  gmx mdrun -s md200.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md200.tpr, VERSION 2026.4 (single precision)
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+100000000 steps, 200000.0 ps (continuing from step 16462800,  32925.6 ps).
+Internal error in destructor of UpdateConstrainGpu: Freeing of the device buffer failed. CUDA error #700 (cudaErrorIllegalAddress): an illegal memory access was encountered.
+
+-------------------------------------------------------
+Program:     gmx mdrun, version 2026.4
+Source file: src/gromacs/gpu_utils/device_stream.cu (line 113)
+Function:    DeviceStream::synchronize() const::<lambda()>
+
+Assertion failed:
+Condition: stat == cudaSuccess
+cudaStreamSynchronize failed. CUDA error #700 (cudaErrorIllegalAddress): an
+illegal memory access was encountered.
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------
+                      :-) GROMACS - gmx mdrun, 2026.4 (-:
+
+Executable:   /home/temp/hima/gmx/bin/gmx
+Data prefix:  /home/rajeev/HIMA/lab/gmx-lab
+Working dir:  /home/temp/hima/run/pep4_r3
+Command line:
+  gmx mdrun -s md200.tpr -cpi md.cpt -deffnm md -nb gpu -pme gpu -bonded gpu -update gpu -ntmpi 1 -ntomp 8 -pin off -cpt 5 -noappend
+
+Reading file md200.tpr, VERSION 2026.4 (single precision)
+Changing nstlist from 20 to 100, rlist from 1.211 to 1.405
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged and most bonded interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 8 OpenMP threads 
+
+starting mdrun 'Title'
+100000000 steps, 200000.0 ps (continuing from step 65109700, 130219.4 ps).
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:   566754.627    70844.330      800.0
+                         19h40:44
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       85.103        0.282        2.030          156.044 
+
+GROMACS reminds you: "All You Need is Greed" (Aztec Camera)
+
