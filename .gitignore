@@ -54,3 +54,10 @@ lab
 tuning
 sync
 all_sim
+
+
+
+#######################################
+
+claude2 --resume 65692079-3686-4987-8b73-fb57947e5c97
+cd /run/user/1001/gvfs/sftp:host=172.30.2.44,user=rajeev/home/rajeev/HIMA
